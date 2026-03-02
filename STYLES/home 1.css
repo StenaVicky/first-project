@@ -1,0 +1,49 @@
+body{
+    /* background: linear-gradient(135deg,rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(../IMAGES/logo); */
+    background: linear-gradient(120deg, rgba(0,0,0,0.2), rgba(0,0,0,0.1)), url(../IMAGES/logo2.jpg);
+}
+.container{
+    display: flex;
+}
+ul{
+    display:flex ;
+    margin: 0px;
+}
+li{
+    font-size: 15px;
+    list-style:none ;
+}
+a{
+    text-decoration-line: none;
+    color: yellow;
+}
+nav{
+  display: flex;  
+  flex-grow:1 ;
+  justify-content: space-around;
+}
+button{
+    font-family: geneva;
+}
+#btn-dark-outline{
+    background-color: transparent;
+    color: yellow;
+    border:1px solid  black;
+    border-radius: 4rem;
+    font-size: 15px;
+    padding: 0.75rem 1.5rem;
+    
+}
+#btn-dark-outline:hover{
+    background-color: yellow;
+    color: white;
+}
+.footer{
+    text-align: center;
+    color: blue;
+}
+.kn{
+    color: yellow;
+    text-align: center;
+    padding: 20px;
+}

@@ -1,0 +1,60 @@
+*{
+background-color: lightblue;
+font-family: geneva;
+background-image: url(../IMAGES/logo\ 3.jpg);
+}
+.li{
+    color: darkblue;
+    background-color: #fff;
+
+}
+.hoe{
+    color: darkblue;
+    flex-direction: column;
+}
+.li-ul-ol{
+    background-color:darkblue;
+}
+ul{
+    display:flex ;
+    margin: 0px;
+    
+}
+li{
+    font-size: 15px;
+    list-style:none ;
+}
+a{
+    text-decoration-line: none;
+    color: blue;
+}
+nav{
+  display: flex;  
+  flex-grow:1 ;
+  justify-content: space-around;
+}
+.ol{
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    padding: 5px;
+    background-color: #fff;
+    
+}
+.ko{
+    text-align: center;
+    font-family: verdana;
+}
+.hoe{
+font-family: geneva;
+padding: 20px;
+color: darkblue;
+background-color: cadetblue;
+}
+.lil{
+    margin: 10px;
+    padding: 10px;
+}
+.oe{
+    
+}

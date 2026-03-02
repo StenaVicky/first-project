@@ -1,0 +1,48 @@
+
+.li{
+    background-color:#fff8e7 ;
+    color:red;
+    background-image: url(../IMAGES/sam2\ \(2\).jpg);
+    
+    
+    
+    
+}
+.kil{
+    text-align: center;
+    font-size: 20px;
+    
+}
+ul{
+    display:flex ;
+    margin: 0px;
+}
+li{
+    font-size: 15px;
+    list-style:none ;
+}
+a{
+    text-decoration-line: none;
+    color: red;
+    padding: 30px;
+}
+nav{
+  display: flex;  
+  flex-grow:1 ;
+  justify-content: space-around;
+}
+.bo{
+    
+    block-size: 4px;
+    font-size: 20px;
+    font-family: cambria;
+    
+}
+.footer{
+    text-align: center;
+    color:black
+}
+.bol{
+  color: black;  
+    
+}
